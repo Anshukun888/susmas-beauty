@@ -1,0 +1,28 @@
+// Gallery photos: photo, filter, description
+export const photos=[
+  ['red_smile','bridal','Bride in a red saree smiling'],
+  ['newari1','bridal','Newari bride with gold headpiece'],
+  ['christian','bridal','Bride in white lace with roses'],
+  ['engage','reception','Engagement look in silver'],
+  ['mehendi','mehendi','Mehendi look with flower jewellery'],
+  ['veil1','bridal','Susma laying a red veil over a bride'],
+  ['class1','academy','A class at the academy'],
+  ['green','reception','Reception look with green beads'],
+  ['red_studio','bridal','Bride in a red and gold saree'],
+  ['reception','reception','Reception look in blush'],
+  ['red_laugh','bridal','Bride in red laughing'],
+  ['creative','academy','Creative eye makeup by a student'],
+  ['earring','bridal','Bride putting on her earring'],
+  ['mehendi2','mehendi','Loose curls with small white flowers'],
+  ['red_portrait','bridal','Bride with a long gold necklace'],
+  ['lash','academy','Eyelash extension being applied'],
+  ['after','bridal','Newari bride resting her chin on her hand'],
+  ['pinksari','reception','Guest in a pink saree'],
+  ['red_down','bridal','Bride in red looking down'],
+  ['withsusma','bridal','A bride standing with Susma'],
+  ['class2','academy','Students at a nail class'],
+  ['red_stand','bridal','Bride in a heavily embroidered red saree'],
+  ['ribbon','academy','Students at a ribbon cutting'],
+  ['newari2','bridal','Newari bride facing the camera'],
+  ['veil2','bridal','Susma arranging a bride’s veil']
+];

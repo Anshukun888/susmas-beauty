@@ -1,0 +1,1 @@
+export const li=(a)=>`<ul class="list">${a.map(([t,k,s,f])=>`<li><a href="contact.html?for=${encodeURIComponent(f||t)}#book"><h3>${t}</h3><span data-price="${k}">Ask price</span>${s?`<small>${s}</small>`:''}</a></li>`).join('')}</ul>`;

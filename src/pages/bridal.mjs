@@ -1,0 +1,13 @@
+import { img } from '../components/image.mjs';
+import { book } from '../components/book-button.mjs';
+import { cta } from '../components/cta.mjs';
+import { li } from '../components/price-list.mjs';
+import { packs } from '../components/packages.mjs';
+import { page } from '../components/layout.mjs';
+
+export default page('bridal',"Bridal Makeup Packages in Hetauda | Susma's","Diamond, Gold and Silver bridal packages, engagement and party makeup, hair, nails and skin care at Susma's in Hetauda.",`
+<section class="ptop"><div class="wrap g"><div class="tx"><h1>Bridal makeup and beauty services</h1><p class="lead">Pick a package for your wedding day, or book a single service. Send your date and Susma will tell you if it is free.</p><div class="row">${book('Book your makeup','','gold')}</div></div><div class="im">${img('veil1','Susma lays a red veil over a finished bride',{eager:1})}</div></div></section>
+<section class="dark sec" style="padding-top:clamp(72px,8vw,120px)"><div class="wrap"><h2>Bridal packages</h2><p class="lead" style="margin-top:20px">Message us with your date and we will tell you what each package includes.</p>${packs}</div></section>
+<section class="sec"><div class="wrap split"><div class="ba stick"><img src="assets/img/chr_before.webp" alt="A bride before makeup, in a satin robe" loading="lazy"><img class="o" src="assets/img/christian.webp" alt="The same bride in a white lace gown and veil with white roses" loading="lazy"><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"><em aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></em></div><div><h2 style="margin-bottom:36px">Makeup</h2>${li([['Bridal makeup','bridal','Nepali, Newari, Christian or Indian style.'],['Engagement makeup','engagement'],['Party makeup','party','For guests, birthdays and events.'],['Nude makeup','nude','A light, natural finish.']])}<h2 style="margin:88px 0 36px">Hair, nails and skin</h2>${li([['Hair','hair','Styling for weddings and events.'],['Nails','nails','Nail art, gel and extensions.'],['Eyelash extension','lashes'],['Facial','facial'],['Manicure and pedicure','manicure'],['Body waxing','waxing']])}</div></div></section>
+<section class="quote"><div><blockquote>“My makeup looks so beautiful. Thank you, di! You did magic!”</blockquote><p>Sanju, in a comment on Susma’s video</p></div><div class="im">${img('green','A finished reception look in white and green with gold jewellery')}</div></section>
+${cta('Tell us your date',book('Book your makeup','','gold'))}`);
