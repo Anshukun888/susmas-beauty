@@ -30,6 +30,7 @@ src/                     What the site is built from
   js/                    Animation, calendar and booking
 scripts/build.mjs        Turns src/ into website/
 package.json             Tools the build needs
+vercel.json              Settings for Vercel hosting
 
 CHANGE PRICES, PHONE NUMBERS OR THE OFFER
 Open website/assets/js/config.js in Notepad or VS Code, edit, save, upload again.
